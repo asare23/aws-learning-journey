@@ -32,3 +32,7 @@ Understand how security groups control traffic to an EC2 instance.
 - A security group is a firewall: everything inbound is blocked unless a rule allows it
 - Restricting SSH to my own IP reduces the risk of brute-force login attempts
 - If my IP changes, I must update the SSH rule or I'll be locked out
+
+## Sceenshots
+
+![Security groups](image.png)
