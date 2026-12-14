@@ -1,6 +1,6 @@
 # 08: Amazon EventBridge Rules
 
-**Date:** [6-12-2026]
+**Date:** [8-12-2026]
 **Region:** [e.g. eu-west-1]
 
 ## Goal

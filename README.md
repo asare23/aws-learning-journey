@@ -8,14 +8,20 @@ Two years of intentional learning, hands-on projects, consistency, and growth. O
 
 ## Progress log
 
-| #   | Topic                                 | Status         | Date   |
-| --- | ------------------------------------- | -------------- | ------ |
-| 01  | Launch first EC2 instance             | ✅ Done        | [date] |
-| 02  | Security groups                       | ✅ Done        | [date] |
-| 03  | IAM setup (MFA, users, groups, roles) | ✅ Done        | [date] |
-| 04  | Host a website with Apache on EC2     | 🔄 In progress | [date] |
-| 05  | S3                                    | ⬜ Planned     |        |
-| 06  | VPC basics                            | ⬜ Planned     |        |
+| #   | Topic                                 | Status     | Date         |
+| --- | ------------------------------------- | ---------- | ------------ |
+| 01  | Launch first EC2 instance             | ✅ Done    | [1-12-2026]  |
+| 02  | Security groups                       | ✅ Done    | [1-12-2026]  |
+| 03  | IAM setup (MFA, users, groups, roles) | ✅ Done    | [2-12-2026]  |
+| 04  | Host a website with Apache on EC2     | ✅ Done    | [2-12-2026]  |
+| 05  | Elastic ip domain for https           | ✅ Done    | [4-12-2026]  |
+| 06  | SQS basics                            | ✅ Done    | [6-12-2026]  |
+| 07  | SNS topics and fan-out                | ✅ Done    | [6-12-2026]  |
+| 08  | EventBridge rules                     | ✅ Done    | [8-12-2026]  |
+| 09  | CloudWatch alarm (EC2 CPU)            | ✅ Done    | [14-12-2026] |
+| 10  | AWS Lambda basics                     | ✅ Done    | [14-12-2026] |
+| 11  | S3                                    | ⬜ Planned |              |
+| 12  | VPC basics                            | ⬜ Planned |              |
 
 ## Tools
 
